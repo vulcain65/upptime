@@ -6,10 +6,10 @@
     "slug": "e-berga",
     "status": "down",
     "uptime": "99.46%",
-    "uptimeDay": "85.63%",
-    "uptimeWeek": "89.16%",
-    "uptimeMonth": "96.81%",
-    "uptimeYear": "97.25%",
+    "uptimeDay": "79.03%",
+    "uptimeWeek": "88.22%",
+    "uptimeMonth": "96.60%",
+    "uptimeYear": "97.23%",
     "time": 850,
     "timeDay": 966,
     "timeWeek": 1099,
@@ -76,7 +76,7 @@
       "2026-12-22": 445,
       "2026-12-24": 441,
       "2026-12-26": 206,
-      "2026-12-27": 1
+      "2026-12-27": 96
     }
   },
   {
@@ -86,10 +86,10 @@
     "slug": "motards-en-voyage",
     "status": "down",
     "uptime": "99.46%",
-    "uptimeDay": "85.65%",
-    "uptimeWeek": "89.17%",
-    "uptimeMonth": "96.82%",
-    "uptimeYear": "97.26%",
+    "uptimeDay": "79.06%",
+    "uptimeWeek": "88.23%",
+    "uptimeMonth": "96.60%",
+    "uptimeYear": "97.24%",
     "time": 602,
     "timeDay": 507,
     "timeWeek": 525,
@@ -156,7 +156,7 @@
       "2026-12-22": 445,
       "2026-12-24": 441,
       "2026-12-26": 206,
-      "2026-12-27": 1
+      "2026-12-27": 96
     }
   },
   {
@@ -165,11 +165,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/b.emdayo.fr.ico",
     "slug": "b-emdayo",
     "status": "down",
-    "uptime": "84.39%",
+    "uptime": "84.38%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "29.54%",
+    "uptimeYear": "29.52%",
     "time": 1368,
     "timeDay": 0,
     "timeWeek": 0,
@@ -182,7 +182,7 @@
       "2026-03-20": 286,
       "2026-03-28": 70,
       "2026-03-31": 22,
-      "2026-12-27": 176,
+      "2026-12-27": 270,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -448,11 +448,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/o.emdayo.fr.ico",
     "slug": "o-emdayo",
     "status": "down",
-    "uptime": "99.23%",
-    "uptimeDay": "85.68%",
-    "uptimeWeek": "89.18%",
-    "uptimeMonth": "96.82%",
-    "uptimeYear": "97.26%",
+    "uptime": "99.22%",
+    "uptimeDay": "79.10%",
+    "uptimeWeek": "88.23%",
+    "uptimeMonth": "96.60%",
+    "uptimeYear": "97.24%",
     "time": 606,
     "timeDay": 518,
     "timeWeek": 552,
@@ -519,7 +519,7 @@
       "2026-12-22": 445,
       "2026-12-24": 440,
       "2026-12-26": 206,
-      "2026-12-27": 0
+      "2026-12-27": 95
     }
   }
 ]
